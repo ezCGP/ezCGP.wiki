@@ -21,4 +21,12 @@ Should be saved to `C:\Program Files\Microsoft MPI\Bin\mpiexec`
 `sudo apt install mpich`
 
 
+# Python Package
+We'll be using the MPI module in [mpi4py](https://mpi4py.readthedocs.io/en/stable/). Install with `pip install mpi4py` or `conda install mpi4py`.
+
+Note, you can't import mpi4py and then later call MPI; treat MPI as the module itself like with matplotlib.pyplot...`from mpi4py import MPI` is the accepted way to import.
+
+
+
+
 

@@ -5,6 +5,9 @@ If you're reading this, then you are on the 'github.com' ('public') servers; the
 
 The intention of 2 repositories is that the private/gatech one is useful to Dr. Zutty to track your contributions for grading, and the public one is great to show future employers your work.
 
+# Git Bash for Windows
+Well, try to not to have Windows honestly...like just not great for programming. But if you must, make sure you have [Git Bash](https://www.stanleyulili.com/git/how-to-install-git-bash-on-windows/). Skip this if you are on any other OS.
+
 # Clone Repository
 Find and go to the directory/folder you'd like to be working out of. Run the following command which will create a folder called 'ezCGP' and will save all contents of the 'master' repo.
 `git clone https://github.com/ezCGP/ezCGP.git`
@@ -13,4 +16,15 @@ Find and go to the directory/folder you'd like to be working out of. Run the fol
 # Create + Add SSH Keys for both accounts
 You may have already done this but it is important to revisit and make sure. Also I should note that the paths may be slightly different for Windows OS systems...sorry.
 
-Go to `cd ~/.ssh` and `ls` for any 'id_rsa' files
+Go to `cd ~/.ssh` and `ls` for any 'id_rsa' files. If you already have public/private keys for both your github.com and github.gatech.edu accounts, then you can skip most steps in the following guide; make sure you also have the config file.
+
+I recommend saving your keys as 'id_rsa' for your github.com account and 'id_rsa_gatech' for your github.gatech.edu account.
+
+Otherwise, to make (or even remake) keys for the 2 accounts, following [this guide](https://medium.com/the-andela-way/a-practical-guide-to-managing-multiple-github-accounts-8e7970c8fd46); you can ignore the sections on making .gitconfig files.
+
+Then note the following lines which will help establish permissions before you do any pushes to remote...so if git ever gets mad at you about permissions or authentication, just do the following:
+```
+$ eval `ssh-agent -s`
+$ ssh-add ~/.ssh/id_rsa ~/.ssh/id_rsa_gatech
+$ git push
+```

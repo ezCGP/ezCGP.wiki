@@ -4,9 +4,8 @@ Welcome to the ezCGP wiki!
 
 * GaTech Github [emade/ezCGP](https://github.gatech.edu/emade/ezCGP)
 * VIP [Notebooks]()
+* [Design Doc](https://docs.google.com/document/d/1X8jGDXHAKkMBgOCYCtgT5v-wSqSLjVhxtZnGqr2hwz4/edit#)
+* [Misc Google Drive](https://drive.google.com/drive/folders/1vR4CSVpKVIZpGTjfyv1O_9NcFC9-XakX)
 
 # Repo + Branch Rules
-tings go here
-
-# New VIP Students
-other tings
+Our convention has been to create a new branch off master at the beginning of each semester called "YYYYS/F-stable". The expectation is that at the beginning of the semester, we will identify several projects to work on and task individuals to each. Then each project will create their own branch off "YYYYS/F-stable" and replace 'stable' for their project name. Each individual will regularly contribute to their project branch and at the end of the semester we will create a series of pull requests to merge our work into the stable branch before we update the master with the stable branch.

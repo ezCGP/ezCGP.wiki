@@ -77,3 +77,8 @@ All together...
 ```
 OMP_NUM_THREADS=1 KMP_WARNING=OFF OMP_PROC_BIND=FALSE mpiexec -n [#] python [pythonfile.py]
 ```
+
+# GPU or Machine MultiProcessing?
+Well, the goal is to eventually move to distribute our evaluation over multiple machines on the cloud. We can do that potentially by reserving nodes each with a cpu and gpu, noting their IP addresses, and adding them to a hostfile. Just an idea; more on that:
+* [YouTube example](https://www.youtube.com/watch?v=3F7P2lAD6hw&feature=youtu.be&t=594)
+* [StackOverflow](https://stackoverflow.com/questions/40595494/how-i-can-create-a-hostfile-using-mpi)

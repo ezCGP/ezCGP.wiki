@@ -15,3 +15,5 @@ MS-MPI [Documentation](https://docs.microsoft.com/en-us/message-passing-interfac
 
 ## Linux
 `sudo apt install mpich`
+
+These each should have install mpiexec somewhere on your machine. On Mac and Linux, it should already be in your `$PATH`; if you run `which mpiexec` and it returns with a file path location then you're all set.

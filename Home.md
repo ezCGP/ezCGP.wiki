@@ -17,8 +17,7 @@ $ eval `ssh-agent -s`
 $ ssh-add ~/.ssh/id_rsa ~/.ssh/id_rsa_gatech
 $ git push origin [BRANCHNAME]
 ```
-
-Also you can only push 
+Contact Rodd with any issues: roddtalebi@gmail.com
 
 # Repo + Branch Rules
 Our convention has been to create a new branch off master at the beginning of each semester called "YYYYS/F-stable". The expectation is that at the beginning of the semester, we will identify several projects to work on and task individuals to each. Then each project will create their own branch off "YYYYS/F-stable" and replace 'stable' for their project name. Each individual will regularly contribute to their project branch and at the end of the semester we will create a series of pull requests to merge our work into the stable branch before we update the master with the stable branch.

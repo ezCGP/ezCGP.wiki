@@ -45,3 +45,5 @@ $ git push origin [BRANCHNAME]
 Also you can only push 
 
 # Download Dependencies + Set Up Python Environment
+
+Check out the [MPI Help Page](https://github.com/ezCGP/ezCGP/wiki/MPI-Help) to download the relevant MPI software for your OS.

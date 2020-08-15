@@ -5,3 +5,6 @@ If you're reading this, then you are on the 'github.com' ('public') servers; the
 
 The intention of 2 repositories is that the private/gatech one is useful to Dr. Zutty to track your contributions for grading, and the public one is great to show future employers your work.
 
+# Clone Repository
+Find and go to the directory/folder you'd like to be working out of. Run the following command which will create a folder called 'ezCGP' and will save all contents of the 'master' repo.
+`git clone https://github.com/ezCGP/ezCGP.git`

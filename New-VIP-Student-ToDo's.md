@@ -39,5 +39,5 @@ Then note the following lines which will help establish permissions before you d
 ```
 $ eval `ssh-agent -s`
 $ ssh-add ~/.ssh/id_rsa ~/.ssh/id_rsa_gatech
-$ git push
+$ git push origin BRANCHNAME
 ```

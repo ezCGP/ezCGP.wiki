@@ -26,7 +26,15 @@ We'll be using the MPI module in [mpi4py](https://mpi4py.readthedocs.io/en/stabl
 
 Note, you can't import mpi4py and then later call MPI; treat MPI as the module itself like with matplotlib.pyplot...`from mpi4py import MPI` is the accepted way to import.
 
+## Quick Usage Overview
+```
+from mpi4py import MPI
 
+node_rank = MPI.COMM_WORLD.Get_rank()
+'''
+returns an integer to represent the core number identity0 is the 'main' core
+'''
 
+```
 
 

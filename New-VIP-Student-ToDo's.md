@@ -1,0 +1,7 @@
+Here we assume you are starting from a fresh slate and we'll take you step by step to have you ready to go in under 30 minutes.
+
+# GitHub Accounts
+If you're reading this, then you are on the 'github.com' ('public') servers; the emade organization and repository your worked out of your first semester in VIP is hosted on the 'github.gatech.edu' ('private') servers. You should have separate accounts and usernames for each; it is *important to note both usernames* and email them to rodd.talebi@gatech.edu and jason.zutty@gtri.gatech.edu so that you can be given write-access to each repository.
+
+The intention of 2 repositories is that the private/gatech one is useful to Dr. Zutty to track your contributions for grading, and the public one is great to show future employers your work.
+

@@ -8,7 +8,7 @@ Basically a 'basic'/'low-level' way to get individual CPU cores to communicate w
 # Download MPI Software
 
 ## Windows
-MS-MPI [Documentation](https://docs.microsoft.com/en-us/message-passing-interface/microsoft-mpi?redirectedfrom=MSDN) page and [v10.1.2 Download](https://www.microsoft.com/en-us/download/confirmation.aspx?id=100593)
+MS-MPI [Documentation](https://docs.microsoft.com/en-us/message-passing-interface/microsoft-mpi?redirectedfrom=MSDN) page and [v10.1.2 Download](https://www.microsoft.com/en-us/download/confirmation.aspx?id=100593) Link
 
 ## Mac
 `brew install mpich` assuming you have homebrew already installed

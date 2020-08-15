@@ -42,4 +42,6 @@ $ ssh-add ~/.ssh/id_rsa ~/.ssh/id_rsa_gatech
 $ git push origin [BRANCHNAME]
 ```
 
+Also you can only push 
+
 # Download Dependencies + Set Up Python Environment

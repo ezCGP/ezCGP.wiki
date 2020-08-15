@@ -69,4 +69,11 @@ But when we do want to parallelize, we can run python with `mpiexec -n [#] pytho
 Here is a [reference page](https://docs.par-tec.com/html/psmpi-userguide/rn01re01.html)
 
 There are also these PATH variables that you can set for your run that I got from previous semester students:
-* OMP_NUM_THREADS=1 [stackoverflow thread](https://stackoverflow.com/questions/43894608/use-of-omp-num-threads-1-for-python-multiprocessing)
+* `OMP_NUM_THREADS=1` [stackoverflow thread](https://stackoverflow.com/questions/43894608/use-of-omp-num-threads-1-for-python-multiprocessing)
+* `KMP_WARNING=OFF` ...can't find anything on this
+* `OMP_PROC_BIND=FALSE` ...also can't say what this does
+
+All together...
+```
+OMP_NUM_THREADS=1 KMP_WARNING=OFF OMP_PROC_BIND=FALSE mpiexec -n [#] python [pythonfile.py]
+```

@@ -12,6 +12,19 @@ Well, try to not to have Windows honestly...like just not great for programming.
 Find and go to the directory/folder you'd like to be working out of. Run the following command which will create a folder called 'ezCGP' and will save all contents of the 'master' repo.
 `git clone https://github.com/ezCGP/ezCGP.git`
 
+# Edit .git/config
+Inside your newly created repository, let's edit the .git/config file. What we want to do is add a second 'pushurl' under '[remote "origin"]' and should look something like this before you save.
+```
+[core]
+    repositoryformatversion = 0
+    ...
+[remote "origin"]
+    url = https://github.com/ezCGP/ezCGP.git
+    fetch = +refs/heads/*:refs/remotes/origin/*
+    pushurl = git@github.com:ezCGP/ezCGP.git
+    pushurl = git@github.gatech.edu:emade/ezCGP.git
+```
+There may be other stuff in the config file but don't worry about it for now.
 
 # Create + Add SSH Keys for both accounts
 You may have already done this but it is important to revisit and make sure. Also I should note that the paths may be slightly different for Windows OS systems...sorry.

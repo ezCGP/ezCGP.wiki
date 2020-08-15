@@ -47,3 +47,10 @@ Also you can only push
 # Download Dependencies + Set Up Python Environment
 
 Check out the [MPI Help Page](https://github.com/ezCGP/ezCGP/wiki/MPI-Help) to download the relevant MPI software for your OS.
+
+And when it comes to Python stuff, first I'm going to assume that you are using **Anaconda**/conda for your python. Do it.
+
+Okay once you have Anaconda, we're going to create our own python environment to make sure that everyone has the exact same packages and versions.
+```
+blah
+```

@@ -32,9 +32,41 @@ from mpi4py import MPI
 
 node_rank = MPI.COMM_WORLD.Get_rank()
 '''
-returns an integer to represent the core number identity0 is the 'main' core
+returns an integer to represent the core number identity
+* 0 is the 'main' core
+* value goes as high as [number of cores]-1
 '''
 
+node_size = MPI.COMM_WORLD.Get_size()
+'''
+returns the number of cores used for the python process.
+if mpiexec is not called with python, then it returns 1
+'''
+
+if node_rank == 0:
+    # do things we only want the 'main'/'task manager' core to handle
+    pass
+
+MPI.COMM_WORLD.Barrier()
+'''
+as a way to sync-up all the processes, this barrier waits for all the 
+individual cores to reach that line of code before they are all allowed to continue
+'''
+
+many_items = MPI.COMM_WORLD.gather(item, root=0)
+# combines the values stored in `item` for each core and makes it available to the 'main'/'task manager' core 0.
+
+item = MPI.COMM_WORLD.scatter(many_items, root=0)
+# distributes the value stored in `many_items` for core 0, to the variable `item` for all the other cores (including core 0)
 ```
 
+# Run Python with mpiexec
 
+The code should still work but only on 1 core if not running with mpiexec.
+
+But when we do want to parallelize, we can run python with `mpiexec -n [#] python [pythonfile.py]`
+
+Here is a [reference page](https://docs.par-tec.com/html/psmpi-userguide/rn01re01.html)
+
+There are also these PATH variables that you can set for your run that I got from previous semester students:
+* OMP_NUM_THREADS=1 [stackoverflow thread](https://stackoverflow.com/questions/43894608/use-of-omp-num-threads-1-for-python-multiprocessing)

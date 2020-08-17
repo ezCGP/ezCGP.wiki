@@ -3,7 +3,7 @@ Welcome to the ezCGP wiki!
 # Quick Links
 
 * GaTech Github [emade/ezCGP](https://github.gatech.edu/emade/ezCGP)
-* VIP [Notebooks]()
+* VIP [Home](https://vip.gatech.edu/wiki/index.php/Automated_Algorithm_Design) Page, [Weekly Updates](https://vip.gatech.edu/wiki/index.php/EzCGP) Page, and [Notebooks](https://vip.gatech.edu/wiki/index.php/Notebooks_Fall_2020)
 * [Design Doc](https://docs.google.com/document/d/1X8jGDXHAKkMBgOCYCtgT5v-wSqSLjVhxtZnGqr2hwz4/edit#)
 * [Misc Google Drive](https://drive.google.com/drive/folders/1vR4CSVpKVIZpGTjfyv1O_9NcFC9-XakX)
 

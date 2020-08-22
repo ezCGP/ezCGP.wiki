@@ -52,5 +52,6 @@ And when it comes to Python stuff, first I'm going to assume that you are using 
 
 Okay once you have Anaconda, we're going to create our own python environment to make sure that everyone has the exact same packages and versions.
 ```
-blah
+conda create -n ezcgp-py --file environment.yaml
 ```
+...be sure to check out the *Conda Cheat Sheet* wiki for this repo.

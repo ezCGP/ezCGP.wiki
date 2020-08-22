@@ -50,8 +50,26 @@ Check out the [MPI Help Page](https://github.com/ezCGP/ezCGP/wiki/MPI-Help) to d
 
 And when it comes to Python stuff, first I'm going to assume that you are using **Anaconda**/conda for your python. Do it.
 
-Okay once you have Anaconda, we're going to create our own python environment to make sure that everyone has the exact same packages and versions.
+Okay once you have Anaconda, we're going to create our own python environment to make sure that everyone has the exact same packages and versions. We also have to install *Augmentor* with pip because it is not yet in conda.
 ```
-conda create -n ezcgp-py --file environment.yaml
+$ conda create -n ezcgp-py --file environment.yaml
+$ pip install Augmentor
 ```
 ...be sure to check out the *Conda Cheat Sheet* wiki for this repo.
+
+And to activate/deactivate the environment...
+```
+$ conda activate ezcgp-py
+$ conda deactivate
+```
+
+# Test Run
+Just to make sure things are working let's try a basic 'problem'...
+```
+$ conda activate ezcgp-py
+$ python main.py --help
+$ python main.py -p problem_multiGaussian -n "my first run" -s 9 -t -d
+$ ls outputs/problem_multiGaussian/
+$ conda deactivate
+```
+

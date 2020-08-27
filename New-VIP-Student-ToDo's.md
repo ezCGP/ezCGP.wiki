@@ -52,7 +52,7 @@ And when it comes to Python stuff, first I'm going to assume that you are using 
 
 Okay once you have Anaconda, we're going to create our own python environment to make sure that everyone has the exact same packages and versions. We also have to install *Augmentor* with pip because it is not yet in conda.
 ```
-$ conda create -n ezcgp-py --file environment.yaml
+$ conda create -n ezcgp-py --file conda_environment.yaml
 $ pip install Augmentor
 ```
 ...be sure to check out the *Conda Cheat Sheet* wiki for this repo.

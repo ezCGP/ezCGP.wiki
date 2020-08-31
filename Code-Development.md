@@ -1,1 +1,1 @@
-Check out the Wiki from our other repo [ezExperimental](https://github.com/ezCGP/ezExperimental/wiki) for the notes taken when developing a bulk of the code starting early 2020.
+Check out the Wiki from our other repo **[ezExperimental](https://github.com/ezCGP/ezExperimental/wiki)** for the notes taken when developing a bulk of the code starting early 2020.

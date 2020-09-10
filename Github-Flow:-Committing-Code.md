@@ -32,6 +32,6 @@ Some things to keep in mind:
 - Code suggestions: It is easier to show than tell
 - Learning opportunity: Code reviews are a great place to learn, both for the author and the reviewer
 
-You can find more guidelines on code reviews by Google [here](https://google.github.io/eng-practices/review/reviewer/standard.html) and [here](https://google.github.io/eng-practices/review/reviewer/looking-for.html). 
+Some additional guidelines on code reviews by Google [here](https://google.github.io/eng-practices/review/reviewer/standard.html) and [here](https://google.github.io/eng-practices/review/reviewer/looking-for.html). 
 
 ![](https://www.rahulpnath.com/static/327b893ee29c7223af26329d94e9e524/3e801/codereview_friendly.png)

@@ -6,8 +6,8 @@ We ideally want to break up all dev work into small, cohesive tasks in the form 
 ## Branching
 **Branch-per-issue workflow** -- for each issue you work on, create a development branch. You do all the implementation and testing on this branch. Ideally, you would be the only person to push code to this branch. Remember to branch off of the most recent "master" branch (this could just be the stable branch for the semester, like `2020F-BaseCodeDevelopment`).
 ``` 
-    git branch feature/featureName
-    git checkout feature/featureName
+    git branch feature/Issue#-featureName
+    git checkout feature/Issue#-featureName
 ```
 ## Testing
 Besides any testing specific to your code changes, you can run the sample problem to make sure everything works as expected: 

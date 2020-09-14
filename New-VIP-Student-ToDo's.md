@@ -51,6 +51,17 @@ Check out the [MPI Help Page](https://github.com/ezCGP/ezCGP/wiki/MPI-Help) to d
 And when it comes to Python stuff, first I'm going to assume that you are using **Anaconda**/conda for your python. Do it.
 
 Okay once you have Anaconda, we're going to create our own python environment to make sure that everyone has the exact same packages and versions. We also have to install *Augmentor* with pip because it is not yet in conda.
+
+#### For Windows
+This is going to be a different version of python than other OS...at the moment of writing this, TensorFlow is not offered on python 3.8.
+```
+$ conda create -n ezcgp-py python=3.7 -c conda-forge --file requirements.txt
+$ pip install mpi4py #only if it fails in requirement.txt file
+$ pip install Augmentor
+```
+
+#### Other OS
+
 ```
 $ conda create -n ezcgp-py --file conda_environment.yaml
 $ pip install Augmentor

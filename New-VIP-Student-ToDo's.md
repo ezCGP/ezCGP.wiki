@@ -6,13 +6,20 @@ If you're reading this, then you are on the 'github.com' ('public') servers; the
 The intention of 2 repositories is that the private/gatech one is useful to Dr. Zutty to track your contributions for grading, and the public one is great to show future employers your work.
 
 # Git Bash for Windows
-Well, try to not to have Windows honestly...like just not great for programming. But if you must, make sure you have [Git Bash](https://www.stanleyulili.com/git/how-to-install-git-bash-on-windows/). Skip this if you are on any other OS.
+Skip this if you are on any other OS.
+
+Well, try to not to have Windows honestly...like just not great for programming. But if you must, make sure you have [Git Bash](https://www.stanleyulili.com/git/how-to-install-git-bash-on-windows/).
+
+Rule of thumb: Use 'Anaconda Prompt' for all things python and conda; use 'Git Bash' for all things git; avoid the basic 'command' terminal in Windows.
+
 
 # Clone Repository
 Find and go to the directory/folder you'd like to be working out of. Run the following command which will create a folder called 'ezCGP' and will save all contents of the 'master' repo.
 `git clone https://github.com/ezCGP/ezCGP.git`
 
 # Edit .git/config
+NOTE: '.git' folder is a 'hidden' directory because it starts with a '.', just trust me that it is there; in the terminal (Git Bash for Windows) in your ezCGP folder type `ls -a` to see it.
+
 Inside your newly created repository, let's edit the .git/config file. What we want to do is add a second 'pushurl' under '[remote "origin"]' and should look something like this before you save.
 ```
 [core]
@@ -29,7 +36,7 @@ There may be other stuff in the config file but don't worry about it for now.
 # Create + Add SSH Keys for both accounts
 You may have already done this but it is important to revisit and make sure. Also I should note that the paths may be slightly different for Windows OS systems...sorry.
 
-Go to `cd ~/.ssh` and `ls` for any 'id_rsa' files. If you already have public/private keys for both your github.com and github.gatech.edu accounts, then you can skip most steps in the following guide; make sure you also have the config file.
+Go to `cd ~/.ssh` and `ls` for any 'id_rsa' files (again, use Git Bash here for Windows). There is a chance you won't have a .ssh folder; no big deal, just make one `mkdir ~/.ssh` and then `cd` to it. If you already have public/private keys for both your github.com and github.gatech.edu accounts, then you can skip most steps in the following guide; make sure you also have the config file.
 
 I recommend saving your keys as 'id_rsa' for your github.com account and 'id_rsa_gatech' for your github.gatech.edu account.
 
@@ -54,6 +61,8 @@ Okay once you have Anaconda, we're going to create our own python environment to
 
 #### For Windows
 This is going to be a different version of python than other OS...at the moment of writing this, TensorFlow is not offered on python 3.8.
+
+Try the first line below normally; if it yells at you about 'mpi4py' not working, edit the requirements.txt file and comment out mpi4py by adding a hash in front of it so it looks like '#mpi4py', then save and close the txt file. Now retry the first line and then run the remaining 2 pip lines.
 ```
 $ conda create -n ezcgp-py python=3.7 -c conda-forge --file requirements.txt
 $ pip install mpi4py #only if it fails in requirement.txt file
@@ -84,3 +93,5 @@ $ ls outputs/problem_multiGaussian/
 $ conda deactivate
 ```
 
+# ZenHub
+Consider adding ZenHub especially if you use Google Chrome for your web browser; we use ZenHub to better visualize our GitHub Issues and Tasks. Click [HERE](https://chrome.google.com/webstore/detail/zenhub-for-github/ogcgkffhplmphkaahpmffcafajaocjbd?hl=en-US) for the link to the Chrome web store.

@@ -18,7 +18,7 @@ This means that I can carry around a $100 laptop, and as long as I have internet
 
 ### How To SSH
 Replace 'someuser' with your Georgia Tech username
-`ssh someuser@pace-ice.pace.gatech.edu`
+```ssh someuser@pace-ice.pace.gatech.edu```
 
 If you have any issues connecting, contact Rodd and then we'll likely have to contact Dr. Jason Zutty.
 

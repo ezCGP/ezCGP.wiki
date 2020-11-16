@@ -21,4 +21,8 @@ $ git push origin [BRANCHNAME]
 Contact Rodd on slack...be sure to @ him or send a direct message.
 
 # Repo + Branch Rules
-Our convention has been to create a new branch off master at the beginning of each semester called "YYYYS/F-stable". The expectation is that at the beginning of the semester, we will identify several projects to work on and task individuals to each. Then each project will create their own branch off "YYYYS/F-stable" and replace 'stable' for their project name. Each individual will regularly contribute to their project branch and at the end of the semester we will create a series of pull requests to merge our work into the stable branch before we update the master with the stable branch.
+At the beginning of each semester we will branch off master to create a development branch named 'YYYYz-stable' where 'YYYY' is the year and 'z' is F for Fall or S for Spring.
+
+Then throughout the semester each individual will work through some logged GitHub issue and create a branch named 'feature/##-issue_name' for the issue number and name/description...see more [HERE](https://github.com/ezCGP/ezCGP/wiki/Github-Flow:-Committing-Code) on that. 
+
+At the end of the semester, all final code will get merged into the respective 'YYYYz-stable' branch through pull requests (after code has been tested), feature branches will get deleted, and then the 'YYYYz-stable' branch will be merged into master.

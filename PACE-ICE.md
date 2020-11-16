@@ -48,8 +48,68 @@ pip install Augmentor
 ```
 
 ## 4. PBS
-What we use pbs for
+They use '.pbs' files to submit a 'job' to be run on an available computer (for simplicity's sake).
+
+Here is a copy/paste from Henry's notes:
+
+> -l: resource-list. One of the more important options, defines resources that the job requires. Examples are:
+> * #PBS -l walltime=10:00:00 job requires 10 hours to run, will be stopped at 10 hours
+> * #PBS -l nodes=2:ppn=4 job requires two nodes and 4 processors per node, for a total of 8 processors
+> * #PBS -l mem=2gb job requires 2gb over all nodes
+>
+> -q: the queue the job is going to be submitted to. Ex:
+> * #PBS -q force-6
+>
+> -N : job name (name that shows up in queue). Ex:
+> * #PBS -N mpiScript
+>
+> -o : names output file. Ex:
+> * #PBS -o results.out
+>
+> -j oe: combines output and error into one file. Ex:
+> * #PBS -j oe
+>
+> -m <a,b,e>: email. Will send a status email based on any combination of a,b,e. b is when job begins, e is when job ends, and a is if job is aborted. Ex:
+> * #PBS -m abe send an email for all three scenarios
+>
+> -M: email addresses to send status emails to. Ex:
+> * #PBS -M user1@gatech.edu user2@gatech.edu will send emails to user1 and user2
+>
+> Example:
+> ```
+> #PBS -N exampleScript               # name of job
+> #PBS -l nodes=1:ppn=2               # resources allocated, 1 node 2 processors
+> #PBS -l walltime=15:00              # job will run at most 15 min
+> #PBS -q force-6                     # job is submitted to force-6 queue
+> #PBS -j oe                          # output and error is combined into the same file
+> #PBS -o gettingStarted.out          # output file is named gettingStarted.out
+>                                     # computation starts here
+> cd $PBS_O_WORKDIR                   # changes into directory where script was submitted from
+>
+> echo "Started on `/bin/hostname`"   # prints name of compute node job was started on
+> ```
+>
+> To request a specific core count:
+> Add cores:x to the directive in your PBS script requesting nodes. Example:
+> * #PBS -l nodes=1:ppn=1:cores24
+> To reserve a job on specific nodes:
+> 
+> Add the -l nodes=<names> to the directives part of your PBS script. Example:
+> * #PBS -l nodes=rich133-p32-33-l.pace.gatech.edu+rich133-p32-33-r.pace.gatech.edu would request 2 specific nodes.
+
 
 
 ## 5. Run
-Tings
+Go to where the pbs file is saved and run
+```
+qsub <filename>.pbs
+```
+If successful, the job ID will be printed to the terminal...will look something like ` 21558450.shared-sched.pace.gatech.edu`
+
+Here are additional commands
+```
+qstat <jobid>             #ex qstat 21558450
+qstat -u <username> -n    # check on all jobs you submitted
+qdel <jobid>              # delete a job
+```
+[Other commands](https://docs.pace.gatech.edu/gettingStarted/commands/)

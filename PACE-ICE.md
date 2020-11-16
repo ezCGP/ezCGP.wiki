@@ -37,11 +37,11 @@ Okay, now we should have the most recent set of code, and have the ability to pu
 PACE-ICE has a very specific way they would like us to setup and use conda...our home directories have a 5gb limit but our '/data' folders have a higher limit so we want to 'hack' around to put our conda info in there.
 
 ```
-cd ~/ #go to your home directory
-mkdir ~/data/.conda #makes a hidden folder in the data directory
-ln -s ~/data/.conda ~/.conda #makes a symlink AKA symbolic link so that anything stored in ~/.conda actuall get's saved to ~/data/.conda
-module avail anaconda #list all available versions
-module load anaconda3/<YYYY.xx> #replace <YYYY.xx> with the most recent version from the list to load it
+cd ~/                                  #go to your home directory
+mkdir ~/data/.conda                    #makes a hidden folder in the data directory
+ln -s ~/data/.conda ~/.conda           #makes a symlink AKA symbolic link so that anything stored in ~/.conda actuall get's saved to ~/data/.conda
+module avail anaconda                  #list all available versions
+module load anaconda3/<YYYY.xx>        #replace <YYYY.xx> with the most recent version from the list to load it
 conda create -n ezcgp-py --file conda_environment.yaml
 conda activate ezcgp-py
 pip install Augmentor

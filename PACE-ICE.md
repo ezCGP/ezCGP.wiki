@@ -42,12 +42,23 @@ mkdir ~/data/.conda                    #makes a hidden folder in the data direct
 ln -s ~/data/.conda ~/.conda           #makes a symlink AKA symbolic link so that anything stored in ~/.conda actuall get's saved to ~/data/.conda
 module avail anaconda                  #list all available versions
 module load anaconda3/<YYYY.xx>        #replace <YYYY.xx> with the most recent version from the list to load it
+cd ~/ezCGP
 conda create -n ezcgp-py --file conda_environment.yaml
 conda activate ezcgp-py
 pip install Augmentor
 ```
 
-## 4. PBS
+## 4. Modify Outputs
+Like how we had to symlink our .conda folder to the data directory, we are going to delete the existing outputs folder and symlink it to data.
+```
+cd ~/ezCGP
+rm -rf outputs
+mkdir ~/data/ezcgp_outputs
+ln -s ~/data/ezcgp_outputs outputs
+```
+
+
+## 5. PBS
 They use '.pbs' files to submit a 'job' to be run on an available computer (for simplicity's sake).
 
 Here is a copy/paste from Henry's notes:
@@ -99,7 +110,7 @@ Here is a copy/paste from Henry's notes:
 
 
 
-## 5. Run
+## 6. Run
 Go to where the pbs file is saved and run
 ```
 qsub <filename>.pbs

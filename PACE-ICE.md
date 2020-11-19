@@ -123,4 +123,20 @@ qstat <jobid>             #ex qstat 21558450
 qstat -u <username> -n    # check on all jobs you submitted
 qdel <jobid>              # delete a job
 ```
+
+## 7. Testing Tensorflow GPU
+Starting an interactive session with a GPU node:
+``` qsub -I -q pace-ice-gpu -l nodes=1:ppn=8:gpus=1:exclusive_process ```
+
+Activate the `ezcgp-py` Conda environment without TensorFlow. Then load the tensorflow gpu module.
+```
+module load tensorflow-gpu/2.0.0
+```
+
+In a python3 REPL environment you can now verify:
+```
+import tensorflow as tf
+print("Num GPUs Available: ", len(tf.config.experimental.list_physical_devices('GPU')))
+```
+
 [Other commands](https://docs.pace.gatech.edu/gettingStarted/commands/)

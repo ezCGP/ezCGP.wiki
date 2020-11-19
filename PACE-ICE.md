@@ -124,6 +124,8 @@ qstat -u <username> -n    # check on all jobs you submitted
 qdel <jobid>              # delete a job
 ```
 
+[Other commands](https://docs.pace.gatech.edu/gettingStarted/commands/)
+
 ## 7. Testing Tensorflow GPU
 Starting an interactive session with a GPU node:
 ``` qsub -I -q pace-ice-gpu -l nodes=1:ppn=8:gpus=1:exclusive_process ```
@@ -139,4 +141,3 @@ import tensorflow as tf
 print("Num GPUs Available: ", len(tf.config.experimental.list_physical_devices('GPU')))
 ```
 
-[Other commands](https://docs.pace.gatech.edu/gettingStarted/commands/)

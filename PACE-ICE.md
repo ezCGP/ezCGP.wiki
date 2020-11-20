@@ -38,8 +38,9 @@ PACE-ICE has a very specific way they would like us to setup and use conda...our
 
 ```
 cd ~/                                  #go to your home directory
-mkdir ~/data/.conda                    #makes a hidden folder in the data directory
-ln -s ~/data/.conda ~/.conda           #makes a symlink AKA symbolic link so that anything stored in ~/.conda actuall get's saved to ~/data/.conda
+mkdir data                             #some had this folder already created, I (Rodd) didn't...shrug emoji
+mkdir data/.conda                      #makes a hidden folder in the data directory
+ln -s data/.conda .conda               #makes a symlink AKA symbolic link so that anything stored in ~/.conda actuall get's saved to ~/data/.conda
 module avail anaconda                  #list all available versions
 module load anaconda3/<YYYY.xx>        #replace <YYYY.xx> with the most recent version from the list to load it
 cd ~/ezCGP

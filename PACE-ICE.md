@@ -142,3 +142,13 @@ import tensorflow as tf
 print("Num GPUs Available: ", len(tf.config.experimental.list_physical_devices('GPU')))
 ```
 
+## 8. MPI
+
+TODO
+
+I get this message after creating conda env...
+> For Linux 64, Open MPI is built with CUDA awareness but this support is disabled by default.
+> To enable it, please set the environmental variable OMPI_MCA_opal_cuda_support=true before
+> launching your MPI processes. Equivalently, you can set the MCA parameter in the command line:
+> mpiexec --mca opal_cuda_support 1 ...
+

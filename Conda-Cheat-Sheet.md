@@ -1,4 +1,19 @@
-I started with a fresh conda environment with the conda-forge channel and then added the packages that I thought I would need. Then I exported the environment list into a yaml file. Done.
+# How I made yaml file
+
+I started with a fresh conda environment with the conda-forge channel and then added the packages that I thought I would need. Then I exported the environment list into a yaml file.
+
+```
+conda create -n temp python=3.7 -c conda-forge
+conda activate temp
+conda install typing numpy pandas matplotlib scipy six pillow opencv scikit-learn mpi4py
+pip install Augmentor
+pip install tensorflow-gpu==2.2.0
+conda env export > conda_environment.yml
+```
+
+Note, python3.8 had troubles installing opencv with conda-forge channel so I moved to python3.7. And mpi4py doesn't work with Windows conda installs so use pip, BUT pip install mpi4py failed miserably on my linux system, so I used conda.
+
+# How to make conda env with yaml file
 
 ```
 conda create -n ezcgp-py --file environment.yaml

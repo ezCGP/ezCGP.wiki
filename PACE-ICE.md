@@ -1,3 +1,5 @@
+Henry re-summarized all this in a really pretty Notion page. [Check it out.](https://www.notion.so/PACE-ICE-GPU-for-Ez-CGP-8be7a2e57c6649229f36505d093952dd) 
+
 # Helpful Links
 The 'How-To' for Pace-Ice will likely change over time so refer to these links if the guide becomes out of date.
 * "ICE Orientation" - [PDF Upload](https://drive.google.com/file/d/19xMz558dA9TUhWJadLnVYxTPqIbneiYF/view?usp=sharing) - [Original Source](https://pace.gatech.edu/sites/default/files/presentation_spring2020_0.pdf)

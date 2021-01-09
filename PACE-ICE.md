@@ -1,4 +1,4 @@
-Henry re-summarized all this in a really pretty Notion page. [Check it out.](https://www.notion.so/PACE-ICE-GPU-for-Ez-CGP-8be7a2e57c6649229f36505d093952dd) 
+Henry re-summarized all this in a really pretty *Notion page*. [Check it out.](https://www.notion.so/PACE-ICE-GPU-for-Ez-CGP-8be7a2e57c6649229f36505d093952dd) 
 
 # Helpful Links
 The 'How-To' for Pace-Ice will likely change over time so refer to these links if the guide becomes out of date.

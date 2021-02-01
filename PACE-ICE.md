@@ -154,3 +154,20 @@ I get this message after creating conda env...
 > launching your MPI processes. Equivalently, you can set the MCA parameter in the command line:
 > mpiexec --mca opal_cuda_support 1 ...
 
+
+## 9. Group Emails from PACE
+The current settings in our submission scripts to PACE-ICE have it so that we receive emails when our jobs start and end. If you find that this adds way too much clutter to your inbox, I suggest you take 5min to do the following.
+
+* Sign into [Outlook](mail.gatech.edu)
+* In the top right, find the 'Settings' gear box icon; click it.
+* At the bottom of that menu, find 'View all Outlook settings'; click it.
+* Go to Mail->Rules; then click the '+' to add a new rule
+* I suggest you call it 'PACE'
+* In 'Add a condition', select 'From' in the dropdown menu and add the following address in the box
+> adm@sched-pace-ice.pace.gatech.edu
+> moabadmin@sched-pace-ice.pace.gatech.edu
+* In 'Add an action', select 'Move to', and in the next box create and name a new folder, maybe call it 'PACE' as well
+* Add another action; select 'Mark as read'
+* And another optional action is to 'Categorize' the emails; create and name a new category/label
+That should be it; click save and then all messages will be moved to a new folder and will be marked as read.
+

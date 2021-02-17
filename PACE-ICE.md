@@ -6,6 +6,7 @@ The 'How-To' for Pace-Ice will likely change over time so refer to these links i
 * PACE [Documentation](http://docs.pace.gatech.edu/) - for [conda envs](https://docs.pace.gatech.edu/software/anacondaEnv/) - for [pbs files](http://docs.pace.gatech.edu/scheduler/job_submission/) - for [misc commands](https://docs.pace.gatech.edu/gettingStarted/commands/) - for [file transfer](https://docs.pace.gatech.edu/storage/globus/)
 * EMADE's [Guide to Using PACE-ICE](https://vip.gatech.edu/wiki/index.php/Guide_to_Using_PACE-ICE)
 * Henry Hoa Luu's original notes - [Google Doc](https://docs.google.com/document/d/1fJ0ihQo8l7LGmRLYf76e0w3RjSXIYS6LtabKrxxrZNc/view)
+* project-share folder on PACE-ICE: /storage/home/hpaceice1/shared-classes/materials/vip/AAD/ezcgp_subgroup/outputs
 
 # Step-by-Step Guide
 We'll try to summarize everything we have learned here in a, hopefully, easy guide.

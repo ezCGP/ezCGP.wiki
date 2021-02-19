@@ -57,8 +57,8 @@ module avail anaconda                  #list all available versions
 module load anaconda3/<YYYY.xx>        #replace <YYYY.xx> with the most recent version from the list to load it
 cd ~/ezCGP/python_envs/
 conda env create -f conda_environment.yml
-conda install https://anaconda.org/anaconda/cudnn/7.6.5/download/linux-64/cudnn-7.6.5-cuda10.1_0.tar.bz2 #for tensorflow to work with gpu
 conda activate ezcgp-py
+conda install https://anaconda.org/anaconda/cudnn/7.6.5/download/linux-64/cudnn-7.6.5-cuda10.1_0.tar.bz2 #for tensorflow to work with gpu
 ```
 
 ## 4. Modify Outputs

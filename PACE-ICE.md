@@ -6,7 +6,7 @@ The 'How-To' for Pace-Ice will likely change over time so refer to these links i
 * PACE [Documentation](http://docs.pace.gatech.edu/) - for [conda envs](https://docs.pace.gatech.edu/software/anacondaEnv/) - for [pbs files](http://docs.pace.gatech.edu/scheduler/job_submission/) - for [misc commands](https://docs.pace.gatech.edu/gettingStarted/commands/) - for [file transfer](https://docs.pace.gatech.edu/storage/globus/)
 * EMADE's [Guide to Using PACE-ICE](https://vip.gatech.edu/wiki/index.php/Guide_to_Using_PACE-ICE)
 * Henry Hoa Luu's original notes - [Google Doc](https://docs.google.com/document/d/1fJ0ihQo8l7LGmRLYf76e0w3RjSXIYS6LtabKrxxrZNc/view)
-* project-share folder on PACE-ICE: /storage/home/hpaceice1/shared-classes/materials/vip/AAD/ezcgp_subgroup/outputs
+* project-share folder on PACE-ICE: /storage/home/hpaceice1/shared-classes/materials/vip/AAD/ezcgp_subgroup
 
 # Step-by-Step Guide
 We'll try to summarize everything we have learned here in a, hopefully, easy guide.
@@ -36,13 +36,14 @@ Go to our Wiki Page for [New VIP Students](https://github.com/ezCGP/ezCGP/wiki/N
 
 Okay, now we should have the most recent set of code, and have the ability to push back up any changes we make locally.
 
-## 3. Conda
+## 3. Conda + Python Environments
 Okay, 2 options here:
 1. Create a symlink to the project-share folder where there is a conda folder for all of us to use
 2. Create your own conda environment folder from scratch because...well I have no idea why you would do this
 
 Symlink Option:
 ```
+rm -rf ~/.conda                        #get rid of your old .conda folder
 ln -s /storage/home/hpaceice1/shared-classes/materials/vip/AAD/ezcgp_subgroup/shared_conda ~/.conda
 module avail anaconda                  #list all available versions
 module load anaconda3/<YYYY.xx>        #replace <YYYY.xx> with the most recent version from the list to load it
@@ -61,12 +62,12 @@ conda activate ezcgp-py
 ```
 
 ## 4. Modify Outputs
-Like how we had to symlink our .conda folder to the data directory, we are going to delete the existing outputs folder and symlink it to data.
+We are going to delete the existing outputs folder and symlink it to data...just be sure not to add this change when you commit to your branch.
 ```
 cd ~/ezCGP
 rm -rf outputs
 mkdir ~/data/ezcgp_outputs
-ln -s ~/data/ezcgp_outputs outputs
+ln -s /storage/home/hpaceice1/shared-classes/materials/vip/AAD/ezcgp_subgroup/outputs outputs
 ```
 
 
@@ -142,12 +143,15 @@ qdel <jobid>              # delete a job
 Starting an interactive session with a GPU node:
 ``` qsub -I -q pace-ice-gpu -l nodes=1:ppn=8:gpus=1:exclusive_process ```
 
-Activate the `ezcgp-py` Conda environment without TensorFlow. Then load the tensorflow gpu module.
+Load in required modules and run!
 ```
-module load tensorflow-gpu/2.0.0
+module load anaconda3/2020.02
+module load cuda/10.1
+conda activate ezcgp-py
+python 
 ```
 
-In a python3 REPL environment you can now verify:
+In the python3 REPL environment you can now verify:
 ```
 import tensorflow as tf
 print("Num GPUs Available: ", len(tf.config.experimental.list_physical_devices('GPU')))

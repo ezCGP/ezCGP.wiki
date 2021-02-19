@@ -18,6 +18,10 @@ Note, python3.8 had troubles installing opencv with conda-forge channel so I mov
 ```
 conda create -n ezcgp-py --file environment.yaml
 ```
+OR
+```
+conda env create --file environment.yaml
+```
 
 Here is a bit of a cheat sheet list of commands:
 * list all available environments `conda info --envs`

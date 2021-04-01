@@ -65,6 +65,7 @@ This is going to be a different version of python than other OS...at the moment 
 Try the first line below normally; if it yells at you about 'mpi4py' not working, edit the requirements.txt file and comment out mpi4py by adding a hash in front of it so it looks like '#mpi4py', then save and close the txt file. Now retry the first line and then run the remaining 2 pip lines.
 ```
 $ conda create -n ezcgp-py python=3.7 -c conda-forge --file requirements.txt
+$ conda activate ezcgp-py
 $ pip install mpi4py
 $ pip install Augmentor
 $ pip install tensorflow-gpu==2.2.0

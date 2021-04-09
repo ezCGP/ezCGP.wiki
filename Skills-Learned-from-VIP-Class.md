@@ -65,6 +65,8 @@ Here is a shortlist of products to be aware of and our recommendation to what le
 * Then there are different software companies that design tools that use some of those strategies: Trello (Kanban), ZenHub (Kanban), Jira (Scrum; part of Atlassian suite), Asana, Notion (you'll be less likely to find this at a hardcore tech company and it is more of a place to share work and notes but it is getting more and more popular). It is good to know these by name but don't even bother sinking time to understand each one.
 * git is a software for version control on your local computer, whereas GitHub, GitLab, and BitBucket offer services to host the version control online, and more recently, have been offering their own services for project management type stuff. It is really important to know that git is not a tool from GitHub but rather that something like GitHub leverages the existing software called git. Also, just know that there is another version control system called svn; it is super outdated but maybe you'll come across it at some ancient company.
 
+As a software developer, code management is going to have to be a major skill. Check out the wiki page Hemang wrote on [GitHub Process Flow](https://github.com/ezCGP/ezCGP/wiki/Github-Flow:-Committing-Code)
+
 # Cloud + Compute Clusters
 Don't be a fool; there is no cloud; everything is a computer! Whether you are online browsing the web, grabbing code from a repo hosted on a site, or ssh-ed onto a remote node, you are using your computer to talk to another computer!
 

@@ -5,6 +5,8 @@ If you're reading this, then you are on the 'github.com' ('public') servers; the
 
 The intention of 2 repositories is that the private/gatech one is useful to Dr. Zutty to track your contributions for grading, and the public one is great to show future employers your work.
 
+After you are added to ezCGP organization, you may wish to make your contributions to this repo visible on your github profile; follow [THESE](https://docs.github.com/en/github/setting-up-and-managing-your-github-user-account/publicizing-or-hiding-organization-membership) instructions to do that. The default is to remain private.
+
 # Git Bash for Windows
 Skip this if you are on any other OS.
 

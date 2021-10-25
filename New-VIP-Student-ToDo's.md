@@ -42,7 +42,14 @@ Go to `cd ~/.ssh` and `ls` for any 'id_rsa' files (again, use Git Bash here for 
 
 I recommend saving your keys as 'id_rsa' for your github.com account and 'id_rsa_gatech' for your github.gatech.edu account.
 
-Otherwise, to make (or even remake) keys for the 2 accounts, following [this guide](https://medium.com/the-andela-way/a-practical-guide-to-managing-multiple-github-accounts-8e7970c8fd46); you can ignore the sections on making .gitconfig files.
+Otherwise, to make (or even remake) keys for the 2 accounts, follow [this guide](https://medium.com/the-andela-way/a-practical-guide-to-managing-multiple-github-accounts-8e7970c8fd46); you can ignore the sections on making .gitconfig files. Here is a cheat sheet if you're too lazy to click the link:
+```
+$ cd ~/.ssh
+$ ssh-keygen -t rsa -C "your_personal_email@domain.com" # save as id_rsa
+$ ssh-keygen -t rsa -C "your_school_email@gatech.edu" # save as id_rsa_gatech
+$ cat ~/.ssh/id_rsa.pub # copy, go to your github.com profile settings, and paste it as a 'New SSH key' 
+$ cat ~/.ssh/id_rsa_gatech.pub # copy, go to your github.gatech.edu profile settings, and paste it as a 'New SSH key' 
+```
 
 Then note the following lines which will help establish permissions before you do any pushes to remote...so if git ever gets mad at you about permissions or authentication, just do the following:
 ```

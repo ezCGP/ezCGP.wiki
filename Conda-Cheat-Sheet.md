@@ -5,7 +5,7 @@ I started with a fresh conda environment with the conda-forge channel and then a
 ```
 conda create -n temp python=3.7 -c conda-forge
 conda activate temp
-conda install typing numpy pandas matplotlib scipy six pillow opencv scikit-learn mpi4py
+conda install typing numpy pandas matplotlib scipy six pillow opencv scikit-learn mpi4py deap
 pip install Augmentor
 pip install tensorflow-gpu==2.2.0
 conda env export > conda_environment.yml

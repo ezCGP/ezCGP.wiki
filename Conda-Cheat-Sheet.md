@@ -14,6 +14,12 @@ conda env export > conda_environment.yml
 
 Note, python3.8 had troubles installing opencv with conda-forge channel so I moved to python3.7. And mpi4py doesn't work with Windows conda installs so use pip, BUT pip install mpi4py failed miserably on my linux system, so I used conda.
 
+# Misc stuff for GPU
+On PACE-ICE and ICEhammer I had to also install this (cudnn 7.6.5 for cuda 10.1) into the conda environment
+```
+conda install https://anaconda.org/anaconda/cudnn/7.6.5/download/linux-64/cudnn-7.6.5-cuda10.1_0.tar.bz2
+```
+
 # How to make conda env with yaml file
 
 ```

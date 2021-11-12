@@ -5,7 +5,7 @@ I started with a fresh conda environment with the conda-forge channel and then a
 ```
 conda create -n temp python=3.7 -c conda-forge
 conda activate temp
-conda install typing numpy pandas matplotlib scipy six pillow opencv scikit-learn mpi4py deap
+conda install typing numpy pandas matplotlib scipy six pillow opencv scikit-learn mpi4py
 pip install deap
 pip install Augmentor
 pip install tensorflow-gpu==2.2.0
@@ -13,6 +13,18 @@ conda env export > conda_environment.yml
 ```
 
 Note, python3.8 had troubles installing opencv with conda-forge channel so I moved to python3.7. And mpi4py doesn't work with Windows conda installs so use pip, BUT pip install mpi4py failed miserably on my linux system, so I used conda.
+
+## PyTorch instead of TensorFlow
+
+```
+conda create -n temp python=3.7 -c conda-forge
+conda activate temp
+conda install typing numpy pandas matplotlib scipy six pillow opencv scikit-learn mpi4py
+conda install pytorch torchvision torchaudio cudatoolkit=10.2 -c pytorch
+pip install deap
+pip install Augmentor
+conda env export > conda_pytorch_environment.yml
+```
 
 # Misc stuff for GPU
 On PACE-ICE and ICEhammer I had to also install this (cudnn 7.6.5 for cuda 10.1) into the conda environment
